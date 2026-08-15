@@ -8,7 +8,8 @@ namespace DiU
     {
         public static WorldSaveGameManager Instance { get; private set; }
 
-        [Header("World Save Game Manager")]
+        [Header("Scene index")]
+        [SerializeField] public int menuSceneIndex = 0;
         [SerializeField] private int worldSceneIndex = 1;
 
         void Awake()
